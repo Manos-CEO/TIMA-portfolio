@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  background: #0a0a0a;
+  color: white;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #0066ff;
+  color: #fff;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-6xl px-6 py-20 md:px-10 md:py-24;
+}
+
+.curved-divider {
+  height: 80px;
+  width: 100%;
+  border-top-left-radius: 100% 80px;
+  border-top-right-radius: 100% 80px;
+  background: #111111;
+}
